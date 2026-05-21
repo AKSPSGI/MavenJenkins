@@ -3,7 +3,7 @@ import org.testng.annotations.Test;
 public class sampleTest {
 @Test
 public void createSampletest() {
-	System.out.println("sample created");
+	System.out.println("DINGA created");
 }
 @Test
 public void createSampletest22() {
