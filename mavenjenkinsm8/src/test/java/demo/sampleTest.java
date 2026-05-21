@@ -7,6 +7,6 @@ public void createSampletest() {
 }
 @Test
 public void createSampletest22() {
-	System.out.println("sample22 created");
+	System.out.println("DINGA DINGI");
 }
 }
